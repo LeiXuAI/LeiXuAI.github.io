@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://leixuai.github.io/sitemap.xml

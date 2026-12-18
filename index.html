@@ -2,222 +2,374 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lei Xu | Postdoctoral Researcher, Tampere University</title>
+    <meta name="description" content="Lei Xu is a postdoctoral researcher at Tampere University working on physiological signal modeling (ECG, PPG), image restoration, generative AI and representation learning.">
+    <meta name="author" content="Lei Xu">
+    <link rel="canonical" href="https://leixuai.github.io/">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <meta name="color-scheme" content="light dark">
 
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Lei Xu | Postdoctoral Researcher">
+    <meta property="og:description" content="Lei Xu is a postdoctoral researcher at Tampere University working on physiological signal modeling (ECG, PPG), image restoration, generative AI and representation learning.">
+    <meta property="og:url" content="https://leixuai.github.io/">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Lei Xu | Postdoctoral Researcher">
+    <meta name="twitter:description" content="Lei Xu is a postdoctoral researcher at Tampere University working on physiological signal modeling (ECG, PPG), image restoration, generative AI and representation learning.">
 
-    <meta
-        name="description"
-        content="Lei Xu — Postdoctoral Researcher in computer vision, generative AI, and representation learning."
-    >
-
-    <title>Lei Xu | Academic Homepage</title>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Lei Xu",
+      "jobTitle": "Postdoctoral Researcher",
+      "url": "https://leixuai.github.io/",
+      "affiliation": {"@type": "CollegeOrUniversity", "name": "Tampere University"},
+      "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Tampere University"},
+                   {"@type": "CollegeOrUniversity", "name": "East China Normal University"}],
+      "sameAs": ["https://github.com/LeiXuAI"],
+      "knowsAbout": ["ECG analysis", "PPG signal processing", "Representation learning", "Image restoration",
+                     "Generative AI", "Hyperspectral imaging", "Computer vision"]
+    }
+    </script>
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <main class="container">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <main class="container" id="main">
 
         <header class="profile">
             <div>
                 <h1>Lei Xu</h1>
-
-                <p class="position">
-                    Postdoctoral Researcher
-                </p>
-
-                <p>
-                    Tampere University, Finland
-                </p>
-
-                <nav class="links">
+                <p class="position">Postdoctoral Researcher</p>
+                <p>Tampere University, Finland</p>
+                <p class="tagline">Learning from physiological signals and restoring signals from degraded measurements.</p>
+                <div class="links">
                     <a href="mailto:marlene_xu@live.com">Email</a>
-
-                    <a
-                        href="https://github.com/LeiXuAI"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        GitHub
-                    </a>
-
-                    <a href="assets/cv_2026.pdf">
-                        CV
-                    </a>
-                </nav>
+                    <a href="https://github.com/LeiXuAI" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="assets/cv_2026.pdf">CV (PDF)</a>
+                </div>
             </div>
-
         </header>
 
-        <section>
-            <h2>About Me</h2>
+        <nav class="sections" aria-label="Sections">
+            <a href="#about">About</a>
+            <a href="#research">Research</a>
+            <a href="#news">News</a>
+            <a href="#publications">Publications</a>
+            <a href="#experience">Experience</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+        </nav>
 
+        <section id="about">
+            <h2>About Me</h2>
             <p>
-                I am a Postdoctoral Researcher at Tampere University.
-                My research focuses on computer vision, generative AI,
-                representation learning, medical AI, image restoration,
-                and hyperspectral imaging.
+                I am a postdoctoral researcher at Tampere University. My work connects two areas:
+                learning representations of physiological signals such as ECG, PPG and PCG, and
+                recovering reliable signals from degraded measurements in image restoration,
+                compressive sensing and hyperspectral imaging.
+            </p>
+            <p>
+                Since 2025 I have worked on ECG representation learning, and I am now extending it
+                to quasi-periodic signals and to multimodal models that combine ECG, PPG and PCG.
+                In parallel I contribute to the Geometric AI project, where we design efficient
+                networks for image deblurring and reconstruction.
+            </p>
+            <p>
+                Before this I worked in industry at Silo AI, deploying computer-vision models on
+                cloud and edge platforms, and at Nokia Technologies on learned video compression.
+                I received my D.Sc. (Tech.) from Tampere University in 2024.
             </p>
         </section>
 
-        <section>
-            <h2>Research Interests</h2>
+        <section id="research">
+            <h2>Research</h2>
+            <div class="cards">
+            <article class="card">
+                <h3>Physiological signal modeling</h3>
+                <p>I build representation-learning methods for ECG and other quasi-periodic signals such as PPG and PCG, including multimodal models that combine them.</p>
+                <p class="related">Related: <a href="#pub-xu2026reports">Ontology-guided ECG learning</a></p>
+            </article>
 
-            <ul class="research-list">
-                <li>Generative AI and diffusion models</li>
-                <li>Computer vision</li>
-                <li>Representation learning</li>
-                <li>Medical AI and ECG analysis</li>
-                <li>Image restoration and deblurring</li>
-                <li>Hyperspectral image analysis</li>
+            <article class="card">
+                <h3>Image restoration and reconstruction</h3>
+                <p>Efficient networks for deblurring, compressive sensing and hyperspectral restoration, built on multi-scale tensor factorization.</p>
+                <p class="related">Related: <a href="#pub-yamac2026emts">EMTS-MHGNet</a>, <a href="#pub-xu2025iccv">Edge detection</a></p>
+            </article>
+
+            <article class="card">
+                <h3>Learning from imbalanced and limited data</h3>
+                <p>Discriminant analysis and generative models for class imbalance, from my doctoral work onward.</p>
+                <p class="related">Related: <a href="#pub-xu2021saliency">Saliency-based LDA</a></p>
+            </article>
+            </div>
+            <ul class="research-list" aria-label="Keywords"><li>Generative AI and diffusion models</li><li>Computer vision</li><li>Representation learning</li><li>Medical AI and ECG analysis</li><li>Image restoration and deblurring</li><li>Hyperspectral image analysis</li></ul>
+
+            <h3 class="subhead">Ongoing work</h3>
+            <ul class="ongoing">
+                <li>
+                    <span class="status">Preprint</span>
+                    <div><h3>ECG representation learning</h3><p>Ontology-guided pretraining for 12-lead ECG, combining generative models with a graph concept network.</p></div>
+                </li>
+
+                <li>
+                    <span class="status">In preparation</span>
+                    <div><h3>Quasi-periodic physiological signals</h3><p>Representation learning for signals with a repeating but variable structure, such as ECG and PPG.</p></div>
+                </li>
+
+                <li>
+                    <span class="status">In progress</span>
+                    <div><h3>Multimodal physiological signals</h3><p>Two works: a large language model over PCG, PPG and ECG, and a JEPA-based model over PPG and ECG.</p></div>
+                </li>
+
+                <li>
+                    <span class="status">Active</span>
+                    <div><h3>Geometric AI: image restoration</h3><p>Deblurring and reconstruction with multi-scale tensor factorization, in the Geometric AI project at Tampere University.</p></div>
+                </li>
             </ul>
         </section>
 
-        <section>
+        <section id="news">
             <h2>News</h2>
+            <div class="news-item">
+                <time datetime="2026-11">November 2026</time>
+                <p>Posted <em>HyMTS</em>, a multiscale tensor factorization network for hyperspectral image restoration (<a href="https://arxiv.org/abs/2611.31506" target="_blank" rel="noopener noreferrer">arXiv</a>).</p>
+            </div>
+
+            <div class="news-item">
+                <time datetime="2026-09">September 2026</time>
+                <p>Posted a study of when reconstruction-based unsupervised anomaly detection succeeds or fails (<a href="https://arxiv.org/abs/2609.28832" target="_blank" rel="noopener noreferrer">arXiv</a>).</p>
+            </div>
 
             <div class="news-item">
                 <time datetime="2026-06">June 2026</time>
-
-                <p>
-                    Our work on efficient real-world image deblurring
-                    was accepted by a CVPR Workshop.
-                </p>
+                <p>Our work on efficient real-world image deblurring was accepted by a CVPR Workshop.</p>
             </div>
 
             <div class="news-item">
                 <time datetime="2026-05">May 2026</time>
-
-                <p>
-                    Released our work on ontology-guided representation
-                    learning for 12-lead ECG.
-                </p>
+                <p>Released our work on ontology-guided representation learning for 12-lead ECG (<a href="https://arxiv.org/abs/2605.25883" target="_blank" rel="noopener noreferrer">arXiv</a>).</p>
             </div>
         </section>
 
-        <section>
+        <section id="publications">
             <h2>Selected Publications</h2>
-
-            <article class="publication">
-                <div>
-                    <h3>
-                        From Reports to Ontologies:
-                        Ontology-Guided Representation Learning
-                        for 12-Lead ECG
-                    </h3>
-
-                    <p>
-                        <strong>Lei Xu</strong>, Fahad Sohrab,
-                        Mehmet Yamac, Meria Heinpaniemi,
-                        Moncef Gabbouj
-                    </p>
-
-                    <p class="venue">
-                        arXiv, 2026
-                    </p>
-
-                    <div class="paper-links">
-                        <a href="#">Paper</a>
-                        <a href="#">Code</a>
-                        <a href="#">BibTeX</a>
-                    </div>
+            <article class="publication" id="pub-xu2026reports">
+                <span class="badge">Medical AI</span>
+                <h3>From Reports to Ontologies: Ontology-Guided Representation Learning for 12-Lead ECG</h3>
+                <p class="authors"><strong>L. Xu</strong>, F. Sohrab, M. Yamaç, M. Heinäniemi, M. Gabbouj</p>
+                <p class="venue">arXiv preprint, 2026</p>
+                <p class="blurb">Ontology-guided masked autoregressive pretraining for 12-lead ECG, using a SNOMED CT concept graph and multi-scale physiological supervision.</p>
+                <div class="paper-links"><a href="https://arxiv.org/abs/2605.25883" target="_blank" rel="noopener noreferrer">Paper</a><button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-xu2026reports">BibTeX</button></div>
+                <div class="bibtex" id="bib-xu2026reports" hidden>
+                    <pre><code>@article{xu2026reports,
+  title={From Reports to Ontologies: Ontology-Guided Representation Learning for 12-Lead ECG},
+  author={Xu, Lei and Sohrab, Fahad and Yama{\c{c}}, Mehmet and Hein{\&quot;a}niemi, Merja and Gabbouj, Moncef},
+  journal={arXiv preprint arXiv:2605.25883},
+  year={2026}
+}</code></pre>
+                    <button type="button" class="copy-bib">Copy</button>
+                </div>
+            </article>
+            <article class="publication" id="pub-yamac2026emts">
+                <span class="badge">Image restoration</span>
+                <h3>EMTS-MHGNet: Efficient Real-World Image Deblurring via Multi-Scale Tensorial Feature Extraction and Lightweight Gated Reconstruction</h3>
+                <p class="authors">M. Yamaç, <strong>L. Xu</strong></p>
+                <p class="venue">CVPR Workshops, 2026</p>
+                <p class="blurb">Efficient real-world deblurring: 32.28 dB PSNR on RSBlur with 0.76M parameters and 199 GMACs.</p>
+                <div class="paper-links"><button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-yamac2026emts">BibTeX</button></div>
+                <div class="bibtex" id="bib-yamac2026emts" hidden>
+                    <pre><code>@inproceedings{yamac2026emts,
+  title={EMTS-MHGNet: Efficient Real-World Image Deblurring via Multi-Scale Tensorial Feature Extraction and Lightweight Gated Reconstruction},
+  author={Yama{\c{c}}, Mehmet and Xu, Lei},
+  booktitle={IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops},
+  year={2026}
+}</code></pre>
+                    <button type="button" class="copy-bib">Copy</button>
+                </div>
+            </article>
+            <article class="publication" id="pub-xu2025iccv">
+                <span class="badge">Computer vision</span>
+                <h3>Multi-Scale Tensorial Summation and Dimensional Reduction Guided Neural Network for Edge Detection</h3>
+                <p class="authors"><strong>L. Xu</strong>, M. Yamaç, M. Ahishali, M. Gabbouj</p>
+                <p class="venue">IEEE/CVF International Conference on Computer Vision (ICCV), 2025</p>
+                
+                <div class="paper-links"><button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-xu2025iccv">BibTeX</button></div>
+                <div class="bibtex" id="bib-xu2025iccv" hidden>
+                    <pre><code>@inproceedings{xu2025edge,
+  title={Multi-Scale Tensorial Summation and Dimensional Reduction Guided Neural Network for Edge Detection},
+  author={Xu, Lei and Yama{\c{c}}, Mehmet and Ahishali, M. and Gabbouj, Moncef},
+  booktitle={IEEE/CVF International Conference on Computer Vision (ICCV)},
+  year={2025}
+}</code></pre>
+                    <button type="button" class="copy-bib">Copy</button>
+                </div>
+            </article>
+            <article class="publication" id="pub-xu2021saliency">
+                <span class="badge">Machine learning</span>
+                <h3>Saliency-Based Multilabel Linear Discriminant Analysis</h3>
+                <p class="authors"><strong>L. Xu</strong>, J. Raitoharju, A. Iosifidis, M. Gabbouj</p>
+                <p class="venue">IEEE Transactions on Cybernetics, 52(10):10200–10213, 2021</p>
+                
+                <div class="paper-links"><button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-xu2021saliency">BibTeX</button></div>
+                <div class="bibtex" id="bib-xu2021saliency" hidden>
+                    <pre><code>@article{xu2021saliency,
+  title={Saliency-Based Multilabel Linear Discriminant Analysis},
+  author={Xu, Lei and Raitoharju, J. and Iosifidis, A. and Gabbouj, Moncef},
+  journal={IEEE Transactions on Cybernetics},
+  volume={52},
+  number={10},
+  pages={10200--10213},
+  year={2021}
+}</code></pre>
+                    <button type="button" class="copy-bib">Copy</button>
                 </div>
             </article>
 
-            <article class="publication">
-                <div>
-                    <h3>
-                        EMTS-MHGNet: Efficient Real-World Image
-                        Deblurring via Multi-Scale Tensorial Feature
-                        Extraction and Lightweight Gated Reconstruction
-                    </h3>
-
-                    <p>
-                        Mehmet Yamac, <strong>Lei Xu</strong>
-                    </p>
-
-                    <p class="venue">
-                        CVPR Workshop, 2026
-                    </p>
-
-                    <div class="paper-links">
-                        <a href="#">Paper</a>
-                        <a href="#">Code</a>
-                        <a href="#">BibTeX</a>
-                    </div>
-                </div>
-            </article>
+            <details class="all-pubs">
+                <summary>All publications (13)</summary>
+                <h4>2026</h4>
+                <ul class="pub-list">
+                    <li><strong>L. Xu</strong>, F. Sohrab, M. Gabbouj, M. Yamaç. “HyMTS: A Multiscale Tensor Factorization-Based Network for Hyperspectral Image Restoration.” <em>arXiv preprint</em>. <a href="https://arxiv.org/abs/2611.31506" target="_blank" rel="noopener noreferrer">arXiv:2611.31506</a>.</li>
+                    <li>M. Yamaç, Y. Must, M. N. Yousaf, <strong>L. Xu</strong>, M. van Gerven. “When Does Unsupervised Learning Succeed or Fail? A PoS Perspective on Reconstruction-Based Anomaly Detection.” <em>arXiv preprint</em>. <a href="https://arxiv.org/abs/2609.28832" target="_blank" rel="noopener noreferrer">arXiv:2609.28832</a>.</li>
+                    <li><strong>L. Xu</strong>, F. Sohrab, M. Yamaç, M. Heinäniemi, M. Gabbouj. “From Reports to Ontologies: Ontology-Guided Representation Learning for 12-Lead ECG.” <em>arXiv preprint</em>. <a href="https://arxiv.org/abs/2605.25883" target="_blank" rel="noopener noreferrer">arXiv:2605.25883</a>.</li>
+                    <li>M. Yamaç, <strong>L. Xu</strong>. “EMTS-MHGNet: Efficient Real-World Image Deblurring via Multi-Scale Tensorial Feature Extraction and Lightweight Gated Reconstruction.” <em>CVPR Workshops</em>.</li>
+                    <li>M. Yamaç, <strong>L. Xu</strong>, S. Kiranyaz, M. Gabbouj. “MTS-CSNet: Multiscale Tensor Factorization for Deep Compressive Sensing on RGB Images.” <em>IEEE International Conference on Image Processing (ICIP)</em>.</li>
+                </ul>
+                <h4>2025</h4>
+                <ul class="pub-list">
+                    <li><strong>L. Xu</strong>, M. Yamaç, M. Ahishali, M. Gabbouj. “Multi-Scale Tensorial Summation and Dimensional Reduction Guided Neural Network for Edge Detection.” <em>IEEE/CVF International Conference on Computer Vision (ICCV)</em>.</li>
+                    <li><strong>L. Xu</strong>, M. Ahishali, M. Gabbouj. “Dropout Concrete Autoencoder for Band Selection on Hyperspectral Image Scenes.” <em>IEEE Geoscience and Remote Sensing Letters</em>.</li>
+                </ul>
+                <h4>2024</h4>
+                <ul class="pub-list">
+                    <li>A. Liang, Q. Liu, <strong>L. Xu</strong>, F. Sohrab, W. Cui, C. Song, M. Gabbouj. “Conformal Prediction on Quantifying Uncertainty of Dynamic Systems.” <em>arXiv preprint</em>. <a href="https://arxiv.org/abs/2412.10459" target="_blank" rel="noopener noreferrer">arXiv:2412.10459</a>.</li>
+                    <li><strong>L. Xu</strong>, M. Gabbouj. “Revisiting Generative Adversarial Networks for Binary Semantic Segmentation on Imbalanced Datasets.” <em>arXiv preprint</em>. <a href="https://arxiv.org/abs/2402.02245" target="_blank" rel="noopener noreferrer">arXiv:2402.02245</a>.</li>
+                </ul>
+                <h4>2021</h4>
+                <ul class="pub-list">
+                    <li><strong>L. Xu</strong>, J. Raitoharju, A. Iosifidis, M. Gabbouj. “Saliency-Based Multilabel Linear Discriminant Analysis.” <em>IEEE Transactions on Cybernetics, 52(10):10200–10213</em>.</li>
+                </ul>
+                <h4>2018</h4>
+                <ul class="pub-list">
+                    <li><strong>L. Xu</strong>, H. Zhang, J. Raitoharju, M. Gabbouj. “Unsupervised Facial Image De-occlusion with Optimized Deep Generative Models.” <em>International Conference on Image Processing Theory, Tools and Applications (IPTA)</em>.</li>
+                    <li><strong>L. Xu</strong>, A. Iosifidis, M. Gabbouj. “Weighted Linear Discriminant Analysis Based on Class Saliency Information.” <em>IEEE International Conference on Image Processing (ICIP)</em>.</li>
+                </ul>
+                <h4>2015</h4>
+                <ul class="pub-list">
+                    <li>H. Huttunen, K. Chen, A. Thakur, A. Krohn-Grimberghe, O. Gencoglu, X. Ni, M. Al-Musawi, <strong>L. Xu</strong>, H. J. Van Veen. “Computer Vision for Head Pose Estimation: Review of a Competition.” <em>Scandinavian Conference on Image Analysis (SCIA), Springer</em>.</li>
+                </ul>
+            </details>
         </section>
 
-        <section>
+        <section id="experience">
             <h2>Experience</h2>
-
             <div class="timeline-item">
                 <span>2026–Now</span>
-
                 <div>
                     <h3>Postdoctoral Researcher</h3>
-                    <p>Tampere University</p>
+                    <p class="org">Tampere University, Finland</p>
+                    <ul><li>Continuing the ECG representation learning work started in 2025, combining generative models with a graph concept network.</li><li>Contributing to the Geometric AI project on image restoration and deblurring; two published papers to date.</li><li>Developing representation learning for quasi-periodic physiological signals (ECG, PPG), and two multimodal physiological-signal works (PCG, PPG, ECG).</li></ul>
                 </div>
             </div>
 
             <div class="timeline-item">
                 <span>2024–2025</span>
-
                 <div>
                     <h3>Postdoctoral Researcher</h3>
-                    <p>PoDoCo Grant</p>
+                    <p class="org">PoDoCo grant, Finland</p>
+                    <ul><li>Worked on GreenVISA: Energy-Efficient VISual Analysis for Industry-Scale Machine Vision Services; two published papers.</li><li>Started ECG representation learning with generative models and a graph concept network (2025).</li></ul>
                 </div>
             </div>
 
             <div class="timeline-item">
                 <span>2022–2023</span>
-
                 <div>
                     <h3>External Researcher</h3>
-                    <p>Nokia Technologies</p>
+                    <p class="org">Nokia Technologies, Finland</p>
+                    <ul><li>Explored deep-learning-based video compression in the Video Coding for Machines (VCM) project.</li></ul>
                 </div>
             </div>
 
             <div class="timeline-item">
                 <span>2022–2023</span>
-
                 <div>
                     <h3>Research Scientist</h3>
-                    <p>Silo AI</p>
+                    <p class="org">Silo AI, Finland</p>
+                    <ul><li>Led research on deploying computer-vision models on the Microsoft Azure platform.</li><li>Built AI models on NVIDIA Jetson platforms with the DeepStream SDK.</li></ul>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <span>2017–2024</span>
+                <div>
+                    <h3>Doctoral Researcher</h3>
+                    <p class="org">Tampere University, Finland</p>
+                    <ul><li>Studied class imbalance: saliency-based linear discriminant analysis for multi-class classification (IEEE Transactions on Cybernetics, 2021) and generative adversarial networks for semantic segmentation.</li></ul>
                 </div>
             </div>
         </section>
 
-        <section>
+        <section id="education">
             <h2>Education</h2>
-
             <div class="timeline-item">
                 <span>2018–2024</span>
-
-                <div>
-                    <h3>Doctor of Science (Technology)</h3>
-                    <p>Tampere University</p>
-                </div>
+                <div><h3>Doctor of Science (Technology)</h3><p class="org">Tampere University, Finland</p></div>
             </div>
 
             <div class="timeline-item">
                 <span>2014–2017</span>
+                <div><h3>Master of Science (Information Technology)</h3><p class="org">Tampere University, Finland</p></div>
+            </div>
 
-                <div>
-                    <h3>Master of Science</h3>
-                    <p>Tampere University</p>
-                </div>
+            <div class="timeline-item">
+                <span>2002–2006</span>
+                <div><h3>Bachelor of Science (Communications Engineering)</h3><p class="org">East China Normal University, China</p></div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <div class="skill-row">
+                <h3>Deep learning</h3>
+                <ul class="chips"><li>PyTorch</li><li>TensorFlow</li><li>Keras</li><li>Hugging Face Transformers</li></ul>
+            </div>
+
+            <div class="skill-row">
+                <h3>Signals and data</h3>
+                <ul class="chips"><li>ECG, PPG and PCG modeling</li><li>HRV analysis</li><li>NumPy</li><li>SciPy</li><li>pandas</li><li>scikit-learn</li></ul>
+            </div>
+
+            <div class="skill-row">
+                <h3>Datasets</h3>
+                <ul class="chips"><li>MIMIC</li><li>PPG-DaLiA</li><li>WESAD</li></ul>
+            </div>
+
+            <div class="skill-row">
+                <h3>Programming</h3>
+                <ul class="chips"><li>Python</li><li>MATLAB</li><li>Linux shell</li><li>GPU clusters</li></ul>
+            </div>
+
+            <div class="skill-row">
+                <h3>LLM tooling</h3>
+                <ul class="chips"><li>RAG</li><li>LangChain</li><li>Claude</li></ul>
+            </div>
+
+            <div class="skill-row">
+                <h3>Deployment</h3>
+                <ul class="chips"><li>NVIDIA Jetson</li><li>DeepStream SDK</li><li>Azure IoT Edge</li></ul>
             </div>
         </section>
 
         <footer>
             <p>
-                © <span id="year"></span> Lei Xu.
-                Hosted with GitHub Pages.
+                © <span id="year">2026</span> Lei Xu. Last updated December 2026.
+                Hosted with GitHub Pages. <a href="#main">Back to top</a>
             </p>
         </footer>
 
