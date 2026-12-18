@@ -61,6 +61,7 @@
             <a href="#research">Research</a>
             <a href="#news">News</a>
             <a href="#publications">Publications</a>
+            <a href="#projects">Projects</a>
             <a href="#experience">Experience</a>
             <a href="#education">Education</a>
             <a href="#skills">Skills</a>
@@ -136,6 +137,11 @@
 
         <section id="news">
             <h2>News</h2>
+            <div class="news-item">
+                <time datetime="2026-12">December 2026</time>
+                <p>Released <em>PPGKit</em>, an open-source Python toolkit for heart-rate estimation from wrist PPG (<a href="https://github.com/LeiXuAI/ppgkit" target="_blank" rel="noopener noreferrer">code</a>).</p>
+            </div>
+
             <div class="news-item">
                 <time datetime="2026-11">November 2026</time>
                 <p>Posted <em>HyMTS</em>, a multiscale tensor factorization network for hyperspectral image restoration (<a href="https://arxiv.org/abs/2611.31506" target="_blank" rel="noopener noreferrer">arXiv</a>).</p>
@@ -265,6 +271,18 @@
                     <li>H. Huttunen, K. Chen, A. Thakur, A. Krohn-Grimberghe, O. Gencoglu, X. Ni, M. Al-Musawi, <strong>L. Xu</strong>, H. J. Van Veen. “Computer Vision for Head Pose Estimation: Review of a Competition.” <em>Scandinavian Conference on Image Analysis (SCIA), Springer</em>.</li>
                 </ul>
             </details>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <article class="project">
+                <span class="badge">Open-source toolkit</span>
+                <h3>PPGKit</h3>
+                <p>A Python toolkit for heart-rate estimation from wrist photoplethysmography (PPG). It suppresses motion artifacts using accelerometer peaks, tracks the heart rate with a confidence score, extracts pulse-wave morphology features, and evaluates results per subject with bootstrap intervals against a naive baseline.</p>
+                <ul><li>Command-line tool, tests, linting and continuous integration; a Jupyter notebook walks through the analysis.</li><li>Loaders for PPG-DaLiA, WESAD and MIMIC, plus a synthetic signal generator for testing.</li><li>Documents its known limits, such as heart rate locking onto the motion cadence.</li></ul>
+                <ul class="chips"><li>Python</li><li>NumPy</li><li>SciPy</li><li>PPG</li><li>Signal quality</li></ul>
+                <div class="paper-links"><a href="https://github.com/LeiXuAI/ppgkit" target="_blank" rel="noopener noreferrer">Code</a></div>
+            </article>
         </section>
 
         <section id="experience">
